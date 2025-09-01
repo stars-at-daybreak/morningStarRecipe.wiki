@@ -9,7 +9,7 @@
 | 이상철 | Frontend | tkdcjf3552@gmail.com |
 | 조은별 | Frontend , design | silverstar9482@gmail.com | 
 
-## 통 방식
+## 소통 방식
 - **데일리**: 매일 16:00 ~ (디스코드) `https://www.notion.so/25fe0030a52380878d6bd355a86a597d` 작성
 - **긴급**: 디스코드
 ## 개발 문서
