@@ -1,7 +1,9 @@
 # 모두의 부엌 Wiki
 > 개발 문서 및 가이드 모음
 
-**README**: [기본 정보는 README 참고](../README.md)
+-**README**: [기본 정보는 README 참고](../README.md)
+-**배포 URL** :([모두의 부엌](https://morningstarrecipe.netlify.app/))
+
 ## 팀 정보
 | 이름 | 담당 | 연락처 |
 |------|------|---------|
