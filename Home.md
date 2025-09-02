@@ -24,7 +24,7 @@
 - [PR 가이드](https://github.com/stars-at-daybreak/Morning-Star-Recipe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C#pr-convention-1) - 코드 리뷰 프로세스
 
 ### 기술 가이드
-- [API 연동](API-Integration) - API 호출 패턴
+- [API 연동](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/API-%EA%B0%80%EC%9D%B4%EB%93%9C) - API 호출 패턴
 
 ### 참고 자료
 - [트러블슈팅](https://www.notion.so/25fe0030a52380878d6bd355a86a597d) - 해결된 문제들
