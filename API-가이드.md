@@ -2,14 +2,9 @@
 
 ## 기본 설정
 
-### 1. 설치
-```bash
-npm install @supabase/supabase-js
-```
-
 ### 2. 타입 생성
 ```bash
-supabase gen types typescript --project-id your-project-id > src/types/database.types.ts
+supabase gen types typescript --project-id ehfaqfxpwmsfcdzrfizc > src/types/database.types.ts
 ```
 
 ### 3. 클라이언트 설정
