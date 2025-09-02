@@ -1,9 +1,7 @@
 # 모두의 부엌 Wiki
 > 개발 문서 및 가이드 모음
 
-- **README**: [기본 정보는 README 참고](../README.md)
-
-- **배포 URL** :([모두의 부엌](https://morningstarrecipe.netlify.app/))
+**README**: [기본 정보는 README 참고](https://github.com/stars-at-daybreak/morningStarRecipe?tab=readme-ov-file#morning-star-recipe)
 
 ## 팀 정보
 | 이름 | 담당 | 연락처 |
@@ -13,7 +11,7 @@
 | 조은별 | Frontend , design | silverstar9482@gmail.com | 
 
 ## 소통 방식
-- **데일리**: 매일 16:00 ~ (디스코드) `https://www.notion.so/25fe0030a52380878d6bd355a86a597d` 작성
+- **데일리**: 매일 16:00 ~ (디스코드) [노션](https://www.notion.so/25fe0030a52380878d6bd355a86a597d) 작성
 - **긴급**: 디스코드
 ## 개발 문서
 ### 시작하기
@@ -30,14 +28,14 @@
 
 ### 참고 자료
 - [트러블슈팅](https://www.notion.so/25fe0030a52380878d6bd355a86a597d) - 해결된 문제들
-- [배포 가이드](Deploy-Guide) - 빌드 및 배포 방법
+- [배포 가이드](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/Deploy-Guide) - 빌드 및 배포 방법
 
 ## 빠른 링크
 
 ### 개발 도구
 - [GitHub Projects](https://github.com/stars-at-daybreak/Morning-Star-Recipe)
 - [Figma 디자인](https://www.figma.com/design/QH2aX9Jzc2uULJPlUgpv0c/%EB%AA%A8%EB%91%90%EC%9D%98%EB%B6%80%EC%97%8C)
-- [배포된 사이트](https://your-project.vercel.app)
+- [배포된 사이트](https://morningstarrecipe.netlify.app/)
 
 ### 내부 자료
 - [회의록](https://www.notion.so/25fe0030a52380878d6bd355a86a597d)
