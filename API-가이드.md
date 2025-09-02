@@ -4,7 +4,7 @@
 
 ### 2. 타입 생성
 ```bash
-supabase gen types typescript --project-id ehfaqfxpwmsfcdzrfizc > src/types/database.types.ts
+supabase gen types typescript --project-id {PROJECT_ID} > src/types/database.types.ts
 ```
 
 ### 3. 클라이언트 설정
