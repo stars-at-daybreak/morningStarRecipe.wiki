@@ -15,9 +15,9 @@
 - [API 연동](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/API-%EA%B0%80%EC%9D%B4%EB%93%9C) - API 호출 패턴
 ---
 ## 참고 자료
-- [트러블슈팅](https://www.notion.so/25fe0030a52380878d6bd355a86a597d) - 해결된 문제들
+- [트러블슈팅](https://www.notion.so/262381ebe372817f937bf64fd0e90eda?v=262381ebe3728146a424000ceacaabb5) - 해결된 문제들
 - [배포 가이드](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/Deploy-Guide) - 빌드 및 배포 방법
-- [회의록](https://www.notion.so/25fe0030a52380878d6bd355a86a597d)
+- [회의록](https://www.notion.so/262381ebe37280679f31e26361c0f4d6?v=262381ebe3728015a5ef000c0eabdc2a)
 ---
 ## 개발 도구
 - [GitHub Projects](https://github.com/stars-at-daybreak/Morning-Star-Recipe)
