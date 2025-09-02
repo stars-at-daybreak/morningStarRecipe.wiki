@@ -11,7 +11,7 @@
 | 조은별 | Frontend , design | silverstar9482@gmail.com | 
 
 ## 소통 방식
-- **데일리**: 매일 16:00 ~ (디스코드) [노션](https://www.notion.so/25fe0030a52380878d6bd355a86a597d) 작성
+- **데일리**: 16:00 ~ (디스코드) [노션](https://www.notion.so/25fe0030a52380878d6bd355a86a597d) 작성
 - **긴급**: 디스코드
 ## 개발 문서
 ### 시작하기
