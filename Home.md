@@ -2,17 +2,6 @@
 > 개발 문서 및 가이드 모음
 
 **README**: [기본 정보는 README 참고](https://github.com/stars-at-daybreak/morningStarRecipe?tab=readme-ov-file#morning-star-recipe)
-
-## 팀 정보
-| 이름 | 담당 | 연락처 |
-|------|------|---------|
-| 김동욱 | Frontend | slasnrndu@gmail.com |
-| 이상철 | Frontend | tkdcjf3552@gmail.com |
-| 조은별 | Frontend , design | silverstar9482@gmail.com | 
-
-## 소통 방식
-- **데일리**: 16:00 ~ (디스코드) [노션](https://www.notion.so/25fe0030a52380878d6bd355a86a597d) 작성
-- **긴급**: 디스코드
 ## 빠른 링크
 ### 시작하기
 - [환경 설정](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95) - 로컬 개발 환경 구축
@@ -29,11 +18,8 @@
 ### 참고 자료
 - [트러블슈팅](https://www.notion.so/25fe0030a52380878d6bd355a86a597d) - 해결된 문제들
 - [배포 가이드](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/Deploy-Guide) - 빌드 및 배포 방법
+- [회의록](https://www.notion.so/25fe0030a52380878d6bd355a86a597d)
 
 ### 개발 도구
 - [GitHub Projects](https://github.com/stars-at-daybreak/Morning-Star-Recipe)
 - [Figma 디자인](https://www.figma.com/design/QH2aX9Jzc2uULJPlUgpv0c/%EB%AA%A8%EB%91%90%EC%9D%98%EB%B6%80%EC%97%8C)
-- [배포된 사이트](https://morningstarrecipe.netlify.app/)
-
-### 내부 자료
-- [회의록](https://www.notion.so/25fe0030a52380878d6bd355a86a597d)
