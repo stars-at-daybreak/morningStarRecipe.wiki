@@ -13,7 +13,7 @@
 ## 소통 방식
 - **데일리**: 16:00 ~ (디스코드) [노션](https://www.notion.so/25fe0030a52380878d6bd355a86a597d) 작성
 - **긴급**: 디스코드
-## 개발 문서
+## 빠른 링크
 ### 시작하기
 - [환경 설정](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95) - 로컬 개발 환경 구축
 - [프로젝트 구조](https://github.com/stars-at-daybreak/Morning-Star-Recipe/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0) - 폴더/파일 구조 설명
@@ -29,8 +29,6 @@
 ### 참고 자료
 - [트러블슈팅](https://www.notion.so/25fe0030a52380878d6bd355a86a597d) - 해결된 문제들
 - [배포 가이드](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/Deploy-Guide) - 빌드 및 배포 방법
-
-## 빠른 링크
 
 ### 개발 도구
 - [GitHub Projects](https://github.com/stars-at-daybreak/Morning-Star-Recipe)
