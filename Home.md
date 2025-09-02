@@ -7,10 +7,10 @@
 - [프로젝트 구조](https://github.com/stars-at-daybreak/Morning-Star-Recipe/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0) - 폴더/파일 구조 설명
 ---
 ## 개발 규칙  
-- [코딩 컨벤션](https://github.com/stars-at-daybreak/Morning-Star-Recipe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C#code-style--formatting-1) - ESLint, Prettier 설정
 - [Git 워크플로우](https://github.com/stars-at-daybreak/Morning-Star-Recipe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C#git-convention-1) - 브랜치 전략, 커밋 규칙
 - [PR 가이드](https://github.com/stars-at-daybreak/Morning-Star-Recipe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C#pr-convention-1) - 코드 리뷰 프로세스
-- [Naming 컨벤션](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C#naming-convention-1)
+- [Naming 컨벤션](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C#naming-convention-1) - 네이밍 설정
+- [코딩 컨벤션](https://github.com/stars-at-daybreak/Morning-Star-Recipe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C#code-style--formatting-1) - ESLint, Prettier 설정
 ---
 ## 기술 가이드
 - [API 연동](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/API-%EA%B0%80%EC%9D%B4%EB%93%9C) - API 호출 패턴
