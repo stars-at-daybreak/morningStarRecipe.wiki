@@ -15,7 +15,7 @@
 - [전역 대상](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C#%EC%A0%84%EC%97%AD-%EC%83%81%ED%83%9C-%ED%9B%84%EB%B3%B4) - zustand로 관리할 전역 대상
 ---
 ## 기술 가이드
-- [수파베이스 연동](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/API-%EA%B0%80%EC%9D%B4%EB%93%9C) - 수파베이스 호출 패턴
+- [수파베이스 연동](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EC%88%98%ED%8C%8C%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EA%B0%80%EC%9D%B4%EB%93%9C) - 수파베이스 호출 패턴
 ---
 ## 참고 자료
 - [트러블슈팅](https://www.notion.so/262381ebe372817f937bf64fd0e90eda?v=262381ebe3728146a424000ceacaabb5) - 해결된 문제들
