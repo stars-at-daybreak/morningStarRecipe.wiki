@@ -2,7 +2,7 @@
 ---
 ## 프로젝트 초기 설정
 
-- [환경 설정](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95) - 로컬 개발 환경 구축
+- [환경 설정](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95#%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C) - 로컬 개발 환경 구축
 - [프로젝트 구조](https://github.com/stars-at-daybreak/Morning-Star-Recipe/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0) - 폴더/파일 구조 설명
 ---
 ## 개발 표준 및 협업 
