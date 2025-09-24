@@ -13,7 +13,7 @@
 - [회의록](https://www.notion.so/262381ebe37280679f31e26361c0f4d6?v=262381ebe3728015a5ef000c0eabdc2a)
 ---
 ## 기술 구현 및 배포
-- [브레이크 포인트](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C#%EB%B8%8C%EB%A0%88%EC%9D%B4%ED%81%AC-%ED%8F%AC%EC%9D%B8%ED%8A%B8) - 모바일 타겟
-- [수파베이스 연동](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EC%88%98%ED%8C%8C%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EA%B0%80%EC%9D%B4%EB%93%9C) - 수파베이스 호출 패턴
-- [배포 가이드](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EB%B0%B0%ED%8F%AC-%EA%B0%80%EC%9D%B4%EB%93%9C) - 빌드 및 배포 방법
-- [전역 대상](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C#%EC%A0%84%EC%97%AD-%EC%83%81%ED%83%9C-%ED%9B%84%EB%B3%B4) - zustand로 관리할 전역 대상
+- [브레이크 포인트](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EA%B8%B0%EC%88%A0-%EA%B5%AC%ED%98%84-%EB%B0%8F-%EB%B0%B0%ED%8F%AC#%EB%B8%8C%EB%A0%88%EC%9D%B4%ED%81%AC%ED%8F%AC%EC%9D%B8%ED%8A%B8) - 모바일 타겟
+- [수파베이스 연동](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EA%B8%B0%EC%88%A0-%EA%B5%AC%ED%98%84-%EB%B0%8F-%EB%B0%B0%ED%8F%AC#supabase-%EC%97%B0%EB%8F%99) - 수파베이스 호출 패턴
+- [배포 가이드](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EA%B8%B0%EC%88%A0-%EA%B5%AC%ED%98%84-%EB%B0%8F-%EB%B0%B0%ED%8F%AC#%EB%B0%B0%ED%8F%AC-%EA%B0%80%EC%9D%B4%EB%93%9C-netlify) - 빌드 및 배포 방법
+- [전역 대상](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EA%B8%B0%EC%88%A0-%EA%B5%AC%ED%98%84-%EB%B0%8F-%EB%B0%B0%ED%8F%AC#%EC%A0%84%EC%97%AD-%EB%8C%80%EC%83%81) - zustand로 관리할 전역 대상
