@@ -21,7 +21,3 @@
 - [트러블슈팅](https://www.notion.so/262381ebe372817f937bf64fd0e90eda?v=262381ebe3728146a424000ceacaabb5) - 해결된 문제들
 - [배포 가이드](https://github.com/stars-at-daybreak/morningStarRecipe/wiki/%EB%B0%B0%ED%8F%AC-%EA%B0%80%EC%9D%B4%EB%93%9C) - 빌드 및 배포 방법
 - [회의록](https://www.notion.so/262381ebe37280679f31e26361c0f4d6?v=262381ebe3728015a5ef000c0eabdc2a)
----
-## 개발 도구
-- [GitHub Projects](https://github.com/stars-at-daybreak/Morning-Star-Recipe)
-- [Figma 디자인](https://www.figma.com/design/QH2aX9Jzc2uULJPlUgpv0c/%EB%AA%A8%EB%91%90%EC%9D%98%EB%B6%80%EC%97%8C)
